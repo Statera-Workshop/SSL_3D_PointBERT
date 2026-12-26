@@ -1,0 +1,17 @@
+{
+ "name": "pt4_point_bert",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "linear probe balanced accuracy (5 KITTI object classes)",
+ "value": 0.9134,
+ "chance": 0.8999,
+ "first10_loss": 3.01254,
+ "last10_loss": 1.73618,
+ "gpu_h": 0.535,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 13:18",
+ "notes": "Point-BERT (Yu et al. 2022): discrete VAE tokeniser (first 20 % of the steps, 1024 codes; paper 8192), then masked patches (25-45 %) predict the codes. Workshop: no point-patch mixing, no MoCo term; 40000 steps, batch 128, 7569 train objects; peak VRAM 3.8 GiB; seed 777"
+}
